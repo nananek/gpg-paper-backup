@@ -1,0 +1,10 @@
+*.pdf
+*.asc
+*.gpg
+*.txt
+!README.md
+__pycache__/
+*.pyc
+.venv/
+input/
+output/

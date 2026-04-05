@@ -1,0 +1,9 @@
+services:
+  gpg-paper-backup:
+    build: .
+    network_mode: "none"
+    volumes:
+      - ./input:/input:ro
+      - ./output:/output
+    entrypoint: ["python", "gpg-paper-backup.py"]
+    command: ["/input/secret-key-backup.asc", "-o", "/output/gpg-paper-backup.pdf"]
